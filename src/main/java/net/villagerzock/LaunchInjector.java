@@ -59,6 +59,7 @@ public class LaunchInjector {
                 }
             }
 
+
             main.run(args);
         } catch (Throwable e) {
             throw new RuntimeException(e);

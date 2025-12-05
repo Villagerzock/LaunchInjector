@@ -6,7 +6,7 @@
 
     <groupId>net.villagerzock</groupId>
     <artifactId>LaunchInjector</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0</version>
 
     <repositories>
         <repository>
@@ -15,7 +15,12 @@
             <url>https://repo.spongepowered.org/repository/maven-public/</url>
         </repository>
     </repositories>
-
+    <distributionManagement>
+        <repository>
+            <id>reposilite-releases</id>
+            <url>http://45.93.249.136:8080/releases</url>
+        </repository>
+    </distributionManagement>
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
